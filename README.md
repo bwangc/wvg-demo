@@ -17,7 +17,7 @@ By default as each build finishes, a reviewer from another vendor checks it agai
 
 Waveguide tests the changes together before they land. If two good builds clash, your agent figures it out.
 
-## Automated human-led design tools
+## A human-led design workflow
 
 Waveguide steers the best design models in parallel, staying away from slop, to help you focus on creation. By default, you make the decisions in each iteration round.
 
