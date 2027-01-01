@@ -27,7 +27,7 @@ Waveguide steers the best design models in parallel, staying away from slop, to 
 
 A live, interactive terminal dashboard shows coding agents from the last 24 hours, grouped by project. See what's running, read your agents' messages, and keep track of your usage across providers.
 
-![Ten agents at work on P vs NP, a warp drive, whale song and the halting problem, two chats waiting for your input, and one chat's checklist](assets/dashboard.png)
+![Ten agents at work on P vs NP, a warp drive, whale song and the halting problem, three chats waiting for your input, and one chat's checklist](assets/dashboard.png)
 
 <p align="center">
   <img src="assets/dashboard-thin.png" alt="The dashboard in a thin window, with the selected agent reporting on its talks with the speed of light" width="392">
